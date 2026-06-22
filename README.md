@@ -1,11 +1,10 @@
 ## Hi there 👋
 
-I design and build scalable web and mobile systems with a focus on reliability, performance, and clean architecture.
+I design and build scalable web systems with a focus on reliability, performance, and clean architecture.
 
 ## ⚙️ Tech Stack
 
 * **Frontend:** Next.js, React
-* **Mobile:** React Native
 * **Backend:** NestJS, Node.js
 * **Language:** TypeScript
 * **Database:** MongoDB, PostgreSQL
