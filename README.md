@@ -6,6 +6,7 @@ I design and build scalable web systems with a focus on reliability, performance
 
 * **Frontend:** Next.js, React
 * **Backend:** NestJS, Node.js
+* **Mobile** React Native
 * **Language:** TypeScript
 * **Database:** MongoDB, PostgreSQL
 
